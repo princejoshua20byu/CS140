@@ -1,3 +1,243 @@
+header {
+   text-align: center;
+   padding: 30px;
+   background-color: black;
+}
+
+header h1{
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(255, 255, 255);
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+    text-align: center;
+    flex: 1;
+    font-size: 18px;
+}
+
+nav a:hover {
+    background-color: rgb(255, 127, 127);
+}
+
+
+
 body {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: url('bground.png');
+    color: white;
+    margin: 0;
+    font-size: larger;
+    text-align: center;
+    
+}
+
+.fave {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+article{
+    background-color: rgb(19, 17, 17);
+    padding:50px;
+    border: 1px solid white;
+}
+
+
+article img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+article figcaption {
+    text-align: center;
+    padding: 5px;
+}
+
+article h2 {
+    text-align: center;
+}
+
+img {
+    
+    justify-content: center;
+    align-items: center;
+    display: block;
+    margin: 0 auto;
+    max-width: 60%;
+    height: auto;
+}
+
+.description {
+    background-color: wheat;
+    color: black;
+    width: 80%;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px gray;
+    text-align: center;
+}
+
+.homepage {
+     background-color: rgb(230, 216, 190);
+    color: black;
+    width: 80%;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px gray;
+    text-align: center;
+
+}
+
+.funkos {
+    background-color: rgb(46, 38, 37);
+    padding: 20px;
+    margin: 90px;
+    padding: 90px;
+}
+
+.funkos h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+th, td {
+    border: 1px solid #e6bfbf;
+    padding: 12px;
+    text-align: left;
+    color: rgb(255, 255, 255);
+}
+
+th {
+    background-color: #aa0e0e;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #574b32;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+tbody tr:hover {
+    background-color: #252525;
+}
+
+caption {
+    font-weight: bold;
+    padding: 15px;
+}
+
+.embeded {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 20px;
+    width: 90%;
+    margin: 20px auto;
+    
+}
+
+.video iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    height: auto;
+    display: block;
+}
+
+footer {
+    background-color: rgb(0, 0, 0);
+    padding: 15px;
+}
+
+@media ONLY screen and (max-width: 650px){
+    header{
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size:25px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a{
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    body{
+        font-size: large;
+    }
+
+    .fave{
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    article {
+        padding: 20px;
+    }
+
+    article img {
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .description, .homepage {
+        width: 90%;
+        padding: 15px;
+        box-sizing: border-box;
+        margin: 20px auto;
+    }
+
+    .funkos {
+        margin: 15px;
+       padding: 20px; 
+    }
+
+    .funkos h2{
+        font-size: 28px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+    .embeded {
+        grid-template-columns: 1fr;
+    }
+
+    .video iframe {
+        width: 100%;
+        aspect-ratio:16/9;
+        height: auto;
+    }
+
+    footer {
+        padding: 10px;
+        font-size:14px;
+    }
 }
