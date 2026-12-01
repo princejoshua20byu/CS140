@@ -24,7 +24,7 @@ document.getElementById('signup-form').addEventListener('submit', function(event
         birthdate: document.getElementById('birthdate').value,
         about: document.getElementById('about').value,
         gender: document.querySelector('input[name="gender"]:checked')?.value || "",
-        course: document.getElementById('course').value,
+        course: document.getElementById('pop').value,
         remember: document.getElementById('remember').checked
     };
     
