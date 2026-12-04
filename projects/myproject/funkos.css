@@ -43,15 +43,22 @@ body {
     text-align: center;
 }
 
+.history {
+    display: block;
+    max-width: 30%;
+}
+
 .fave {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
 }
 
 article {
     background-color: rgb(19, 17, 17);
-    padding: 50px;
+    padding: 20px;
     border: 1px solid white;
 }
 
@@ -173,7 +180,7 @@ aside {
 }
 
 main {
-    max-width: 700px;
+    max-width: 1200px;
     margin: 30px auto;
 }
 
