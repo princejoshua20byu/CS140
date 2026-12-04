@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little World of Funko Pop</title>
+    <link rel="stylesheet" href="funkos.css">
+</head>
+<body>
+    <header>
+        <h1>A Little World of Funko Pop</h1>
+        <nav>
+            <a href="index.html" >Homepage</a>
+            <a href="funko1.html" >History</a>
+            <a href="funko2.html" >Best Funko</a>
+            <a href="funko3.html" >My Funko Pops</a>
+            <a href="funko4.html" >Videos</a>
+            <a href="funko5.html" class="active">Favorites</a>  
+        </nav>
+    </header>
+    <main class="form">
+        <h2>Favorite Funko Pops</h2>
+
+
+    <form action="formprocessing.html" method="get" id="signup-form">
+            <div class="form-row">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Last Name, First Name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="email@xxx.com" required>
+            </div>
+
+            <div class="form-row">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="form-row">
+            <label for="birthdate">Date of Birth:</label>
+            <input type="date" id="birthdate" name="birthdate" required>
+            </div>
+
+            <div class="form-row">
+            <label for="about">About Funko:</label>
+            <textarea id="about" name="about" placeholder="Something about you!"></textarea>
+            </div>
+
+            <fieldset>
+                <legend>Gender</legend>
+
+                <div class="form-row">
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+                </div>
+
+                <div class="form-row">
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+                </div>
+            </fieldset>
+
+                <div class="form-row">
+                <label for="pop">Choose Your Favorite:</label>
+
+            <select id="pop" name="pop" required>
+                <option value="">--Select a Funko Pop</option>
+                <option value="Boruto with Rasengan">Boruto with Rasengan</option>
+                <option value="Naruto Shippuden Gaara">Naruto Shippuden Gaara</option>
+                <option value="Tobi">Tobi</option>
+                <option value="Demon Slayer">Demon Slayer</option>
+            </select>
+            </div>
+
+                <div class="form-row checkbox-row">
+                <input type="checkbox" id="remember" name="remember" value="yes">
+                <label for="remember">Remember Me</label>
+                </div>
+            
+            <button type="submit">Submit</button>
+            <p id="message"></p>
+        </form>
+    </main>
+ 
+    <footer>
+        <p>&copy; Prince Astrero, 2026</p>
+    </footer>
+
+    <script src="funko.js"></script>
+</body>
+</html>

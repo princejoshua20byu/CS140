@@ -1,16 +1,11 @@
 header {
     text-align: center;
     padding: 30px;
-    background-color: black;
-}
-
-header h1 {
-    margin: 0;
 }
 
 nav {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
     background-color: white;
 }
 
@@ -19,19 +14,24 @@ nav a {
     text-decoration: none;
     color: black;
     padding: 15px;
-    text-align: center;
-    flex: 1;
+    text-align: center; 
     font-size: 18px;
 }
 
-nav a:hover {
-    background-color:rgb(102, 95, 95);
-}
 
 nav a.active{
     background-color: rgb(116, 5, 5);
     color: rgb(255, 255, 255);
     font-weight: bold;
+}
+
+.homepage {
+    background-color: rgb(230, 216, 190);
+    color: black;
+    width: 100%;
+    margin: 60px auto;
+    padding: 25px;
+    text-align: center;
 }
 
 body {
@@ -46,62 +46,15 @@ body {
 .history {
     display: block;
     max-width: 30%;
-}
-
-.fave {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-    max-width: 1200px;
-    margin: 20px auto;
-}
-
-article {
-    background-color: rgb(19, 17, 17);
-    padding: 20px;
-    border: 1px solid white;
-}
-
-article img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-article figcaption {
-    text-align: center;
-    padding: 5px;
-}
-
-article h2 {
-    text-align: center;
-}
-
-img {
-    display:block;
     margin: 0 auto;
-    max-width: 60%;
-    height: auto;
 }
 
 .description {
     background-color: wheat;
     color: black;
     width: 80%;
-    margin: 40px auto;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px gray;
-    text-align: center;
-}
-
-.homepage {
-    background-color: rgb(230, 216, 190);
-    color: black;
-    width: 80%;
-    margin: 60px auto;
-    padding: 25px;
-    border-radius: 12px;
+    margin: 20px auto;
+    padding: 10px;
     box-shadow: 0 4px 10px gray;
     text-align: center;
 }
@@ -110,7 +63,6 @@ img {
     background-color: rgb(48, 41, 41);
     padding: 20px;
     margin: 90px;
-    border-radius: 20px;
 }
 
 .funkos h2 {
@@ -119,7 +71,7 @@ img {
 }
 
 th, td {
-    border: 1px solid #e6bfbf;
+    border: 1px solid #c21919;
     padding: 12px;
     text-align: left;
     color: rgb(255, 255, 255);
@@ -130,32 +82,40 @@ th {
     color: white;
 }
 
-tbody tr:nth-child(even) {
-    background-color: #574b32;
-}
-
 table {
     width: 100%;
-    border-collapse: collapse ;
 }
 
-tbody tr:hover {
-    background-color: #252525;
-}
 
 caption {
     font-weight: bold;
     padding: 15px;
 }
 
-aside {
-    background-color: #d6d6d6;
+
+
+.fave {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin: 20px auto;
+}
+
+article {
+    background-color: rgb(0, 0, 0);
+    border: 1px solid white;
     padding: 10px;
-    margin: 15px;
-    border: 2px solid rgb(230, 174, 21);
-    border-radius: 10px;
-    color: black;
-    text-align: center;
+}
+
+
+img {
+    max-width: 90%;
+    height: auto;
+}
+
+
+aside a, article a {
+    color:wheat
 }
 
 
@@ -165,6 +125,7 @@ aside {
     gap: 20px;
     width: 90%;
     margin: 20px auto;
+    
 }
 
 .video iframe {
@@ -174,13 +135,8 @@ aside {
     display: block;
 }
 
-.logo {
-    max-width: 150px;
-    display: block;
-}
 
 main {
-    max-width: 1200px;
     margin: 30px auto;
 }
 
@@ -188,25 +144,16 @@ form {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    background-color: rgb(36, 35, 35);
+    background-color: rgb(0, 0, 0);
     padding: 25px;
     box-shadow: 0 4px 10px;
     border: thin solid red;
-    border-radius: 20px;
-}
 
-form label {
-    display: inline-block;
 }
 
 .form-row input {
     padding: 10px;
     background-color: azure;
-    border-radius: 5px;
-}
-
-.form-row input:focus {
-    background-color: white;
 }
 
 .form-row input:not([type="radio"]):not([type="checkbox"]){
@@ -225,25 +172,19 @@ form label {
 
 fieldset {
     padding: 15px;
-    border: 1px solid red;
-    border-radius: 5px;
+    border: 1px solid rgb(109, 60, 60);
 }
 
-legend {
-    font-weight: bold;
-}
 
 button {
     padding: 10px;
     background-color: white;
     color: black;
-    cursor: pointer;
-    border-radius: 5px;
 }
 
 input[type="radio"],
 input[type="checkbox"] {
-    flex: none;
+    flex:none;
 }
 
 form div {
@@ -252,23 +193,10 @@ form div {
     gap: 10px;
 }
 
-form div label {
-    width: 150px;
-}
-
 form div input,
 form div textarea,
 form div select {
-    flex: 1;
-}
-
-fieldset div {
-    justify-content: flex-start;
-}
-
-fieldset div label {
-    width: auto;
-    flex: none;
+    width: 90;
 }
 
 #message {
@@ -280,7 +208,7 @@ fieldset div label {
 footer {
     background-color: black;
     padding: 15px;
-    margin-top: 10px;
+    margin-top: 20px;
 }
 
 @media ONLY screen and (max-width: 650px){
@@ -290,6 +218,7 @@ footer {
 
     header h1 {
         font-size: 25px;
+        margin-bottom: 10px;
     }
 
     nav {
@@ -352,7 +281,6 @@ footer {
 
     .video iframe {
         width: 100%;
-        aspect-ratio: 16/9;
         height: auto;
     }
 
@@ -374,12 +302,8 @@ footer {
         align-items: stretch;
     }
 
-    form div label {
-        width: auto;
-    }
-
     button {
-        padding: 15px;
+        padding: 20px;
         font-size: 18px;
     }
 
@@ -388,17 +312,10 @@ footer {
         align-items: center;
     }
 
-    fieldset div label {
-        width: auto;
-    }
-
     .checkbox-row {
         flex-direction: row;
         align-items: center;
         justify-content: flex-start;
     }
 
-    .checkbox-row label {
-        width: auto;
-    }
 }

@@ -1,4 +1,4 @@
-
+// This JavaScript code was generated with the help of ChatGPT.
 document.getElementById('signup-form').addEventListener('submit', function(event) {
     event.preventDefault();
 
