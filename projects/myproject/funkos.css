@@ -19,14 +19,13 @@ nav a {
     text-decoration: none;
     color: black;
     padding: 15px;
-    text-align: 15px;
     text-align: center;
     flex: 1;
     font-size: 18px;
 }
 
 nav a:hover {
-    background-color: rgb(255,127.127);
+    background-color:rgb(102, 95, 95);
 }
 
 nav a.active{
