@@ -45,7 +45,7 @@ body {
 
 .history {
     display: block;
-    max-width: 30%;
+    max-width: 25%;
     margin: 0 auto;
 }
 
@@ -92,8 +92,6 @@ caption {
     padding: 15px;
 }
 
-
-
 .fave {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -109,7 +107,7 @@ article {
 
 
 img {
-    max-width: 90%;
+    max-width: 40%;
     height: auto;
 }
 
@@ -157,8 +155,6 @@ form {
 }
 
 .form-row input:not([type="radio"]):not([type="checkbox"]){
-    padding: 10px;
-    background-color: azure;
     border: 1px solid #AAB8CA;
 }
 
@@ -167,12 +163,11 @@ form {
     padding: 10px;
     background-color: azure;
     border: 1px solid #AAB8CA;
-    border-radius: 5px;
 }
 
 fieldset {
     padding: 15px;
-    border: 1px solid rgb(109, 60, 60);
+    border: 1px solid rgb(235, 19, 19);
 }
 
 
@@ -188,16 +183,11 @@ input[type="checkbox"] {
 }
 
 form div {
-    display: flex;
+    display: block;
     align-items: center;
     gap: 10px;
 }
 
-form div input,
-form div textarea,
-form div select {
-    width: 90;
-}
 
 #message {
     color: green;
